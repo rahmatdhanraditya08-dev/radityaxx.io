@@ -1,8 +1,5 @@
 # Hi there! 👋 I'm Raditya
 
-![Banner](https://img.shields.io/badge/SutanNetzWerkstatt-20232A?style=for-the-badge&logo=github&logoColor=white) 
-*(Ganti link ini dengan link gambar banner kamu jika sudah diupload)*
-
 ## 👩‍💻 About Me
 - 🔭 I’m currently working on **IoT Monitoring Systems & Data Center Inventory**
 - 🌱 I’m currently learning **Advanced Python, Linux Automation & Microcontrollers**
